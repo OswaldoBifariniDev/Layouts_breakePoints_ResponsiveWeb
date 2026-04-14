@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+.main-header {
+    max-width: 1200px;
+    margin: 0 auto 20px;
+    border-bottom: 2px solid #ccc;
+}
+
+#box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.smallbox,
+.bigbox {
+    background-color: #fdfaf4;
+    border: 1px solid #c5bba8;
+    border-radius: 5px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.image-wrapper img {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 0.9rem;
+    color: #444;
+    line-height: 1.4;
+}
+
+
+@media (min-width: 480px) {
+    #box {
+        max-width: 460px;
+    }
+}
+
+@media (min-width: 767px) {
+    #box {
+        max-width: 750px;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .smallbox {
+        width: calc(50% - 10px);
+    }
+
+    .bigbox {
+        width: 100%;
+    }
+}
+
+@media (min-width: 1200px) {
+    #box {
+        max-width: 1150px;
+        flex-wrap: nowrap;
+    }
+
+    .smallbox,
+    .bigbox {
+        width: 33.33%;
+        min-height: 350px;
+    }
+}
